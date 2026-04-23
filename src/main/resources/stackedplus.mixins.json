@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "stackedplus.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ItemStackLimitMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

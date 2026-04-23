@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "stackedplus",
+	"version": "1.0",
+	"name": "StackedPlus",
+	"description": "A lightweight utility mod that increases the maximum stack size for all items, allowing for better inventory management",
+	"authors": [
+		"IronHeartStudios"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/stackedplus/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"stackedplus.StackedPlus"
+		],
+		"client": [
+			"stackedplus.client.StackedPlusClient"
+		],
+		"fabric-datagen": [
+			"stackedplus.client.StackedPlusDataGenerator"
+		]
+	},
+	"mixins": [
+		"stackedplus.mixins.json",
+		{
+			"config": "stackedplus.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
